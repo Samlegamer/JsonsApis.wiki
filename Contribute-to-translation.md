@@ -17,15 +17,19 @@ The making translation have two mode :
 
 For this include all folder named (mcwXXXX) like mcwroofs or mcwfences.
 In this tutorial I can take mcwfences folder for example :
+
 ![image](https://github.com/user-attachments/assets/57853cb7-ab32-44c7-84be-f0a85f543d6f)
+
 This folder contains differents txt file for the macaw's translations like wood.txt :
-```<%k_picket_fence>: "%l Picket Fence"```
-```<%k_stockade_fence>: "%l Stockade Fence"```
-```<%k_horse_fence>: "%l Horse Fence"```
-```<%k_wired_fence>: "%l Wired Fence"```
-```<%k_highley_gate>: "%l Highley Gate"```
-```<%k_pyramid_gate>: "%l Pyramid Gate"```
-```<%k_curved_gate>: "%l Curved Gate"```
+```
+<%k_picket_fence>: "%l Picket Fence"
+<%k_stockade_fence>: "%l Stockade Fence"
+<%k_horse_fence>: "%l Horse Fence"
+<%k_wired_fence>: "%l Wired Fence"
+<%k_highley_gate>: "%l Highley Gate"
+<%k_pyramid_gate>: "%l Pyramid Gate"
+<%k_curved_gate>: "%l Curved Gate"
+```
 The file have the id paramater like `<%k_picket_fence>`.
 For making a correct translation need to modify the second parameter like `"%l Picket Fence"`.
 
@@ -37,6 +41,7 @@ For include a translation you can modify the files in mcw folders.
 
 For mods translations it's semi-differents.
 The file have be name by a version specific, for example bop have this files :
+
 ![image](https://github.com/user-attachments/assets/2ffcf049-c203-420a-a9fa-4d3f50ce42ed)
 
 `bopLeaveLang.txt` -> It's the translation for leaves lang for Bop mod 1.16.5-1.19.4 versions
